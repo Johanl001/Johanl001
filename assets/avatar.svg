@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Painted portrait of Dhanraj in a deep red suit">
+<style>
+.s{animation:drift 9s ease-in-out infinite alternate}.s2{animation-delay:-4s}
+.head{animation:tilt 8s ease-in-out infinite;transform-origin:300px 410px}
+.brow{animation:brow 8s ease-in-out infinite}
+.glint{animation:glint 8s ease-in-out infinite;opacity:0}
+.body{animation:breathe 5s ease-in-out infinite}
+@keyframes drift{to{transform:translate(14px,-18px)}}
+@keyframes tilt{0%,45%,80%,100%{transform:rotate(0)}55%,70%{transform:rotate(-3deg)}}
+@keyframes brow{0%,52%,72%,100%{transform:translateY(0)}58%,66%{transform:translateY(-9px)}}
+@keyframes glint{0%,58%{opacity:0;transform:translateX(-30px)}63%{opacity:.85}70%,100%{opacity:0;transform:translateX(45px)}}
+@keyframes breathe{50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3a0d10"/><stop offset=".5" stop-color="#c8371d"/><stop offset="1" stop-color="#f7b267"/></linearGradient>
+<clipPath id="frame"><rect width="600" height="720" rx="18"/></clipPath>
+<clipPath id="lens"><path d="M208 240h76l-6 46q-4 8-14 8h-38q-12 0-14-10zM316 240h76l-4 44q-2 10-14 10h-38q-10 0-14-8z"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="600" height="720" fill="url(#bg)"/>
+<g class="s" opacity=".55"><path fill="#ffd9a0" d="M330 0h120L250 420h-70z"/><path fill="#ef4a2b" d="M20 120l130-30-20 70-100 20zM470 330l130-60v80l-110 30z"/><path fill="#5b1115" d="M60 0h50v170H60zM505 40h60v90h-60zM20 380l60-14v130l-60 20z"/></g>
+<g class="s s2" fill="#ff6a3d"><path d="M90 250l34-12-20 24zM500 210l26-30-8 40zM120 90h22v22h-22zM520 470l44-10-30 26z"/><path stroke="#ffe3bd" stroke-width="3" d="M420 130l150-110M30 560l110-90M460 250l90-60"/></g>
+<g class="body">
+<path fill="#4a0e14" d="M40 720q10-190 86-230l110-48h128l110 48q76 40 86 230z"/>
+<path fill="#7d1a1f" d="M364 442l110 48q76 40 86 230H430l-20-170z"/>
+<path fill="#2b070c" d="M126 490q-50 60-60 230h90l18-150z"/>
+<path fill="#f6e7d3" d="M236 442l64 30 64-30-22 278h-84z"/>
+<path fill="#d9b99f" d="M300 472l64-30-22 278h-30z"/>
+<path fill="#9d1f27" d="M281 484h38l-10 30 22 160-31 46-31-46 22-160z"/><path fill="#6c1018" d="M309 514l22 160-31 46z"/>
+<path fill="#64141b" d="M236 442l-52 42 26 34-22 18 104 184h8l-40-170z"/>
+<path fill="#8f2228" d="M364 442l52 42-26 34 22 18-104 184h-8l40-170z"/>
+<path fill="#fff4e2" d="M236 440l64 34-38 38-30-54zM364 440l-64 34 38 38 30-54z"/>
+<path fill="#fff1d6" d="M412 590l18-22 8 16 20-12-2 20z"/>
+</g>
+<g class="head">
+<path fill="#9a5636" d="M255 360h90v86l-45 30-45-30z"/><path fill="#74391f" d="M255 372q45 40 90 0v26q-45 38-90 0z"/>
+<path fill="#b86d46" d="M196 256q-24-8-20 24t30 34zM404 256q24-8 20 24t-30 34z"/>
+<path fill="#c07a50" d="M200 196q10-80 100-80t100 80v106q-6 50-44 86-24 22-56 22t-56-22q-38-36-44-86z"/>
+<path fill="#e6a06a" d="M318 130q70 14 76 90v80q-8 44-36 72l6-76-30-52z"/>
+<path fill="#a15f3c" d="M200 196v106q6 50 44 86l-14-90 14-100z"/>
+<path fill="#221012" d="M192 248q-24-70 6-116 8-34 44-38 22-32 64-24 38-22 66 6 36 4 40 40 24 38-4 132l-12-66q-20-6-30-34-30 22-76 18-30 16-62 4-12 36-24 30z"/>
+<path fill="#4b1f1a" d="M232 106q30-30 68-18-30 4-46 26zM318 80q42-12 62 24-30-16-62-8zM210 140q14-24 42-26-24 16-28 40z"/>
+<path fill="#8c2f20" d="M376 96q34 20 26 70-8-36-34-52z"/>
+<path fill="#221012" d="M218 232q30-20 66-6l-2 10q-32-8-62 4z"/>
+<path class="brow" fill="#221012" d="M316 226q36-16 68 4l-2 12q-32-14-66-6z"/>
+<path fill="#f3dcc4" d="M229 265q19-17 38 0-19 13-38 0zM333 265q19-17 38 0-19 13-38 0z"/><g fill="#2a1210"><circle cx="248" cy="263" r="6.5"/><circle cx="352" cy="263" r="6.5"/><path d="M227 265q21-22 42-2-21-14-42 2zM331 263q21-20 42 2-21-16-42-2z"/></g>
+<path fill="#9a5636" d="M302 250l18 66-10 10-28-4 14-10z"/>
+<path fill="#2a1414" d="M206 300q8 30 30 34 22-16 64-12 42-4 64 12 22-4 30-34-2 60-40 92-24 24-54 24t-54-24q-38-32-40-92z"/>
+<path fill="#c07a50" d="M262 344q38-14 76 0-6 26-38 28t-38-28z"/>
+<path fill="#8e3a31" d="M270 350q30-8 62-4-12 16-32 15t-30-11z"/>
+<path fill="#1b0c0d" d="M262 346q20-24 38-14 18-10 38 12-22-8-38-5-18-3-38 7z"/>
+<g clip-path="url(#lens)"><rect x="200" y="234" width="200" height="64" fill="#ffd9a0" opacity=".16"/><path class="glint" fill="#fff6e0" d="M250 234h16l-28 64h-16zM356 234h16l-28 64h-16z"/></g>
+<g fill="none" stroke="#f1cf8e" stroke-width="3.5" stroke-linejoin="round"><path d="M208 240h76l-6 46q-4 8-14 8h-38q-12 0-14-10zM316 240h76l-4 44q-2 10-14 10h-38q-10 0-14-8z"/><path d="M282 252q18-10 36 0M262 236q38-6 76 0M208 244l-22 10M392 244l22 10"/></g>
+</g>
+<path class="s" fill="#ff7a45" d="M70 620l40-16-22 30zM540 590l20-34 4 40z"/>
+</g>
+</svg>
